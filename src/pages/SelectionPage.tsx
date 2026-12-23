@@ -1,6 +1,6 @@
 
 
-import { useState, useEffect } from "react"
+import { useState, useEffect, useMemo } from "react"
 import type { FC } from "react"
 
 /**
@@ -93,11 +93,11 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
       setSearchText(search.toLocaleLowerCase())
     }
 
-    const filteredProducts = products.filter(product => {
+    const filteredProducts = useMemo(() => products.filter(product => {
         const matchesCategory = selectedCategory ? product.category === selectedCategory : true;
         const matchesSearch = searchText ? product.title.toLowerCase().includes(searchText) : true;
         return matchesCategory && matchesSearch;
-    });
+    }), [products, selectedCategory, searchText]);
 
     const [selectedProduct, setSelectedProduct] = useState<Core.Products.ProductDTO | null>(null);
 
