@@ -1,0 +1,64 @@
+{
+  "usesTypeScript": true,
+  "usesStyledComponents": false,
+  "usesCssModule": false,
+  "cssPreprocessor": "css",
+  "testLibrary": "Testing Library",
+  "component": {
+    "default": {
+      "path": "src/components",
+      "withStyle": true,
+      "withTest": true,
+      "withStory": true,
+      "withLazy": false,
+      "withIndex": true,
+      "customTemplates": {
+        "index": "templates/components/index.tsx",
+        "component": "templates/components/TemplateName.tsx",
+        "story": "templates/components/TemplateName.stories.tsx",
+        "style": "templates/components/TemplateName.style.css",
+        "test": "templates/components/TemplateName.test.tsx"
+      }
+    },
+    "feature": {
+      "path": "src/features",
+      "withStyle": true,
+      "withTest": true,
+      "withStory": false,
+      "withLazy": false,
+      "withIndex": true,
+      "withHook": true,
+      "customTemplates": {
+        "index": "templates/features/index.tsx",
+        "hook": "templates/features/useLogic.hook.tsx",
+        "component": "templates/features/TemplateName.tsx",
+        "story": "templates/features/TemplateName.stories.tsx",
+        "style": "templates/features/TemplateName.style.css",
+        "test": "templates/features/TemplateName.test.tsx"
+      }
+    },
+    "page": {
+      "path": "src/pages",
+      "withStyle": true,
+      "withTest": false,
+      "withStory": false,
+      "withLazy": true,
+      "withIndex": true,
+      "customTemplates": {
+        "index": "templates/pages/index.tsx",
+        "component": "templates/pages/TemplateName.tsx",
+        "lazy": "templates/pages/TemplateName.lazy.tsx",
+        "story": "templates/pages/TemplateName.stories.tsx",
+        "style": "templates/pages/TemplateName.style.css",
+        "test": "templates/pages/TemplateName.test.tsx"
+      }
+    },
+    "hook": {
+      "path": "src/hooks",
+      "flat": true,
+      "customTemplates": {
+        "component": "templates/hooks/useTemplateName.ts"
+      }
+    }
+  }
+}

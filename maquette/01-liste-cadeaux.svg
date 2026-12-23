@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" font-family="Arial, Helvetica, sans-serif">
+<title>Liste des cadeaux</title>
+<desc>Cadeaux du groupe, avec le payeur et la part de chacun</desc>
+<rect width="390" height="844" fill="#fff"/>
+<g data-component="GroupHeader">
+<text x="20" y="48" font-size="22" font-weight="700" fill="#222" text-anchor="start">Noël chez Mamie</text><text x="20" y="70" font-size="14" font-weight="400" fill="#666" text-anchor="start">24 décembre, 4 participants</text><text x="20" y="112" font-size="20" font-weight="700" fill="#222" text-anchor="start">315,00 €</text><text x="20" y="132" font-size="13" font-weight="400" fill="#666" text-anchor="start">de cadeaux achetés</text><text x="200" y="112" font-size="20" font-weight="700" fill="#222" text-anchor="start">+30,00 €</text><text x="200" y="132" font-size="13" font-weight="400" fill="#666" text-anchor="start">on vous doit</text>
+</g>
+<g data-component="Tabs">
+<a href="01-liste-cadeaux.svg" aria-label="Cadeaux"><rect x="0" y="152" width="195" height="46" fill="#fff"/><text x="97.5" y="181" font-size="15" font-weight="700" fill="#222" text-anchor="middle">Cadeaux</text><line x1="0" y1="197" x2="195" y2="197" stroke="#222" stroke-width="3"/></a><a href="03-equilibres.svg" aria-label="Équilibres"><rect x="195" y="152" width="195" height="46" fill="#fff"/><text x="292.5" y="181" font-size="15" font-weight="400" fill="#666" text-anchor="middle">Équilibres</text><line x1="195" y1="198" x2="390" y2="198" stroke="#bbb" stroke-width="1"/></a>
+</g>
+<text x="20" y="232" font-size="14" font-weight="700" fill="#222" text-anchor="start">Achetés (4)</text><g data-component="GiftRow">
+<rect x="20" y="252" width="48" height="48" fill="#eee" stroke="#bbb"/><line x1="20" y1="252" x2="68" y2="300" stroke="#bbb" stroke-width="1"/><line x1="68" y1="252" x2="20" y2="300" stroke="#bbb" stroke-width="1"/><text x="82" y="272" font-size="16" font-weight="600" fill="#222" text-anchor="start">Machine à café</text><text x="82" y="293" font-size="13" font-weight="400" fill="#666" text-anchor="start">Pour Mamie, payé par vous</text><text x="370" y="272" font-size="16" font-weight="600" fill="#222" text-anchor="end">120,00 €</text><text x="370" y="293" font-size="13" font-weight="400" fill="#666" text-anchor="end">votre part 30,00 €</text><line x1="20" y1="312" x2="370" y2="312" stroke="#bbb" stroke-width="1"/>
+</g>
+<g data-component="GiftRow">
+<rect x="20" y="326" width="48" height="48" fill="#eee" stroke="#bbb"/><line x1="20" y1="326" x2="68" y2="374" stroke="#bbb" stroke-width="1"/><line x1="68" y1="326" x2="20" y2="374" stroke="#bbb" stroke-width="1"/><text x="82" y="346" font-size="16" font-weight="600" fill="#222" text-anchor="start">Casque audio</text><text x="82" y="367" font-size="13" font-weight="400" fill="#666" text-anchor="start">Pour Inès, payé par Paul</text><text x="370" y="346" font-size="16" font-weight="600" fill="#222" text-anchor="end">90,00 €</text><text x="370" y="367" font-size="13" font-weight="400" fill="#666" text-anchor="end">votre part 30,00 €</text><line x1="20" y1="386" x2="370" y2="386" stroke="#bbb" stroke-width="1"/>
+</g>
+<g data-component="GiftRow">
+<rect x="20" y="400" width="48" height="48" fill="#eee" stroke="#bbb"/><line x1="20" y1="400" x2="68" y2="448" stroke="#bbb" stroke-width="1"/><line x1="68" y1="400" x2="20" y2="448" stroke="#bbb" stroke-width="1"/><text x="82" y="420" font-size="16" font-weight="600" fill="#222" text-anchor="start">Plaid en laine</text><text x="82" y="441" font-size="13" font-weight="400" fill="#666" text-anchor="start">Pour Papi, payé par Hugo</text><text x="370" y="420" font-size="16" font-weight="600" fill="#222" text-anchor="end">60,00 €</text><text x="370" y="441" font-size="13" font-weight="400" fill="#666" text-anchor="end">votre part 15,00 €</text><line x1="20" y1="460" x2="370" y2="460" stroke="#bbb" stroke-width="1"/>
+</g>
+<g data-component="GiftRow">
+<rect x="20" y="474" width="48" height="48" fill="#eee" stroke="#bbb"/><line x1="20" y1="474" x2="68" y2="522" stroke="#bbb" stroke-width="1"/><line x1="68" y1="474" x2="20" y2="522" stroke="#bbb" stroke-width="1"/><text x="82" y="494" font-size="16" font-weight="600" fill="#222" text-anchor="start">Coffret de BD</text><text x="82" y="515" font-size="13" font-weight="400" fill="#666" text-anchor="start">Pour Hugo, payé par Inès</text><text x="370" y="494" font-size="16" font-weight="600" fill="#222" text-anchor="end">45,00 €</text><text x="370" y="515" font-size="13" font-weight="400" fill="#666" text-anchor="end">votre part 15,00 €</text><line x1="20" y1="534" x2="370" y2="534" stroke="#bbb" stroke-width="1"/>
+</g>
+<text x="20" y="570" font-size="14" font-weight="700" fill="#222" text-anchor="start">À acheter (1)</text><g data-component="GiftRow">
+<rect x="20" y="590" width="48" height="48" fill="#eee" stroke="#bbb"/><line x1="20" y1="590" x2="68" y2="638" stroke="#bbb" stroke-width="1"/><line x1="68" y1="590" x2="20" y2="638" stroke="#bbb" stroke-width="1"/><text x="82" y="610" font-size="16" font-weight="600" fill="#222" text-anchor="start">Jeu de société</text><text x="82" y="631" font-size="13" font-weight="400" fill="#666" text-anchor="start">Pour Paul, prévu par vous</text><text x="370" y="610" font-size="16" font-weight="600" fill="#222" text-anchor="end">36,00 €</text><text x="370" y="631" font-size="13" font-weight="400" fill="#666" text-anchor="end">part prévue 12,00 €</text><line x1="20" y1="650" x2="370" y2="650" stroke="#bbb" stroke-width="1"/>
+</g>
+<g data-component="PrimaryButton">
+<a href="02-ajouter-cadeau.svg" aria-label="Ajouter un cadeau"><rect x="20" y="764" width="350" height="50" fill="#222" stroke="#222"/><text x="195" y="795" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Ajouter un cadeau</text></a>
+</g>
+<rect x=".5" y=".5" width="389" height="843" fill="none" stroke="#222" pointer-events="none"/>
+</svg>

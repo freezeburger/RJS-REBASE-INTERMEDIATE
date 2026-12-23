@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 844" width="390" height="844" font-family="Arial, Helvetica, sans-serif">
+<title>Équilibres</title>
+<desc>Solde de chaque participant et remboursements à faire</desc>
+<rect width="390" height="844" fill="#fff"/>
+<g data-component="GroupHeader">
+<text x="20" y="48" font-size="22" font-weight="700" fill="#222" text-anchor="start">Noël chez Mamie</text><text x="20" y="70" font-size="14" font-weight="400" fill="#666" text-anchor="start">24 décembre, 4 participants</text><text x="20" y="112" font-size="20" font-weight="700" fill="#222" text-anchor="start">315,00 €</text><text x="20" y="132" font-size="13" font-weight="400" fill="#666" text-anchor="start">de cadeaux achetés</text><text x="200" y="112" font-size="20" font-weight="700" fill="#222" text-anchor="start">+30,00 €</text><text x="200" y="132" font-size="13" font-weight="400" fill="#666" text-anchor="start">on vous doit</text>
+</g>
+<g data-component="Tabs">
+<a href="01-liste-cadeaux.svg" aria-label="Cadeaux"><rect x="0" y="152" width="195" height="46" fill="#fff"/><text x="97.5" y="181" font-size="15" font-weight="400" fill="#666" text-anchor="middle">Cadeaux</text><line x1="0" y1="198" x2="195" y2="198" stroke="#bbb" stroke-width="1"/></a><a href="03-equilibres.svg" aria-label="Équilibres"><rect x="195" y="152" width="195" height="46" fill="#fff"/><text x="292.5" y="181" font-size="15" font-weight="700" fill="#222" text-anchor="middle">Équilibres</text><line x1="195" y1="197" x2="390" y2="197" stroke="#222" stroke-width="3"/></a>
+</g>
+<text x="20" y="232" font-size="14" font-weight="700" fill="#222" text-anchor="start">Soldes</text><g data-component="BalanceRow">
+<text x="20" y="268" font-size="15" font-weight="600" fill="#222" text-anchor="start">Vous</text><rect x="196" y="250" width="78" height="26" fill="#777" stroke="#222"/><text x="370" y="268" font-size="15" font-weight="600" fill="#222" text-anchor="end">+30,00 €</text>
+</g>
+<g data-component="BalanceRow">
+<text x="20" y="314" font-size="15" font-weight="600" fill="#222" text-anchor="start">Paul</text><text x="370" y="314" font-size="15" font-weight="600" fill="#222" text-anchor="end">0,00 €</text>
+</g>
+<g data-component="BalanceRow">
+<text x="20" y="360" font-size="15" font-weight="600" fill="#222" text-anchor="start">Hugo</text><rect x="157" y="342" width="39" height="26" fill="#ddd" stroke="#222"/><text x="370" y="360" font-size="15" font-weight="600" fill="#222" text-anchor="end">−15,00 €</text>
+</g>
+<g data-component="BalanceRow">
+<text x="20" y="406" font-size="15" font-weight="600" fill="#222" text-anchor="start">Inès</text><rect x="157" y="388" width="39" height="26" fill="#ddd" stroke="#222"/><text x="370" y="406" font-size="15" font-weight="600" fill="#222" text-anchor="end">−15,00 €</text>
+</g>
+<line x1="196" y1="242" x2="196" y2="428" stroke="#222" stroke-width="1"/><text x="20" y="466" font-size="14" font-weight="700" fill="#222" text-anchor="start">Remboursements à faire (2)</text><g data-component="SettlementCard">
+<rect x="20" y="480" width="350" height="104" fill="#fff" stroke="#bbb"/><text x="34" y="512" font-size="16" font-weight="400" fill="#222" text-anchor="start">Hugo vous doit</text><text x="356" y="512" font-size="16" font-weight="700" fill="#222" text-anchor="end">15,00 €</text><rect x="34" y="530" width="322" height="40" fill="#fff" stroke="#222"/><text x="195" y="555" font-size="14" font-weight="400" fill="#222" text-anchor="middle">Marquer comme remboursé</text>
+</g>
+<g data-component="SettlementCard">
+<rect x="20" y="596" width="350" height="104" fill="#fff" stroke="#bbb"/><text x="34" y="628" font-size="16" font-weight="400" fill="#222" text-anchor="start">Inès vous doit</text><text x="356" y="628" font-size="16" font-weight="700" fill="#222" text-anchor="end">15,00 €</text><rect x="34" y="646" width="322" height="40" fill="#fff" stroke="#222"/><text x="195" y="671" font-size="14" font-weight="400" fill="#222" text-anchor="middle">Marquer comme remboursé</text>
+</g>
+<g data-component="PrimaryButton">
+<rect x="20" y="764" width="350" height="50" fill="#222" stroke="#222"/><text x="195" y="795" font-size="16" font-weight="600" fill="#fff" text-anchor="middle">Partager le récapitulatif</text>
+</g>
+<rect x=".5" y=".5" width="389" height="843" fill="none" stroke="#222" pointer-events="none"/>
+</svg>
