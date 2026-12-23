@@ -38,19 +38,19 @@ npx generate-react-cli component Nom --type=hook              # src/hooks/useNom
 
 <!-- LINE_COUNT_PLACEHOLDER_1 -->
 
-**Lines of Code:** `1875`  
-**Project Size:** Compact utility 🛠️
+**Lines of Code:** `2820`  
+**Project Size:** Growing codebase 🏗️
 
 | Extension | Files | Effective LOC |
 |-----------|--------|----------------:|
-| `.tsx` | 45 | 626 |
-| `.ts` | 15 | 388 |
+| `.tsx` | 91 | 1667 |
+| `.ts` | 15 | 391 |
 | `.mdx` | 1 | 327 |
 | `.md` | 7 | 265 |
-| `.css` | 15 | 264 |
+| `.css` | 26 | 165 |
 | `.avif` | 1 | 5 |
 | `no_ext` | 8 | 0 |
-| **Total** | **92** | **1875** |
+| **Total** | **149** | **2820** |
 
 <!-- LINE_COUNT_PLACEHOLDER_2 -->
 
