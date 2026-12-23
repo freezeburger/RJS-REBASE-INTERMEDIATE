@@ -1,7 +1,7 @@
 import ProductSelectionInfo from './ProductSelectionInfo';
 
 export default {
-  title: 'ProductSelectionInfo',
+  title: 'Features/ProductSelectionInfo',
   component: ProductSelectionInfo,
 };
 

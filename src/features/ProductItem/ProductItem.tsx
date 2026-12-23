@@ -5,11 +5,11 @@ import * as Core from "@/core"
 
 interface ProductItemProps {
   item: Core.Products.ProductDTO;
-  selected: boolean;
+  selected?: boolean;
   onSelect?: () => void;
 }
 
-const ProductItem: FC<ProductItemProps> = ({ item, selected, onSelect }) => {
+const ProductItem: FC<ProductItemProps> = ({ item, selected = false, onSelect }) => {
   return (
     <article onClick={onSelect} className="ProductItem card shadow-sm mb-2" data-testid="ProductItem">
       <div className="card-body d-flex align-items-center gap-3">

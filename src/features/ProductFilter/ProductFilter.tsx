@@ -7,13 +7,13 @@ interface ProductFilterProps {
   /**
    * extrait des données de la liste des produit
    */
-  categories: Array<Core.Products.ProductDTO["category"]>;
-  onChangeCategory: (categorie: string) => void;
-  onChangeText: (search: string) => void;
+  categories?: Array<Core.Products.ProductDTO["category"]>;
+  onChangeCategory?: (categorie: string) => void;
+  onChangeText?: (search: string) => void;
 
 }
 
-const ProductFilter: FC<ProductFilterProps> = ({ categories, onChangeCategory, onChangeText }) => {
+const ProductFilter: FC<ProductFilterProps> = ({ categories = [], onChangeCategory = () => {}, onChangeText = () => {} }) => {
 
   const htmlId = useId();
 

@@ -1,8 +1,23 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { fn } from '@storybook/test';
+
 import ProductFilter from './ProductFilter';
 
-export default {
-  title: 'ProductFilter',
+const meta = {
+  title: 'Features/ProductFilter',
   component: ProductFilter,
-};
+  args: {
+    categories: ['beauty', 'fragrances', 'furniture', 'groceries'],
+    onChangeCategory: fn(),
+    onChangeText: fn(),
+  },
+} satisfies Meta<typeof ProductFilter>;
 
-export const Default = {};
+export default meta;
+type Story = StoryObj<typeof meta>;
+
+export const Default: Story = {};
+
+export const NoCategories: Story = {
+  args: { categories: [] },
+};

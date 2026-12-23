@@ -1,7 +1,7 @@
 import ProductList from './ProductList';
 
 export default {
-  title: 'ProductList',
+  title: 'Features/ProductList',
   component: ProductList,
 };
 
