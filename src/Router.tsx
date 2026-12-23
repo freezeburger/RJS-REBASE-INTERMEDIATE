@@ -23,7 +23,7 @@ export const router = createBrowserRouter([
             },
             {
                 path: "/selection",
-                Component: Pages.Selection,
+                Component:() => <Pages.Selection preload={true} />,// Pages.Selection,
                 handle: {
                     title: "Selection"
                 }
@@ -33,6 +33,13 @@ export const router = createBrowserRouter([
                 Component: Pages.List,
                 handle: {
                     title: "List"
+                }
+            },
+            {
+                path: "/notification",
+                Component: Pages.Notification,
+                handle: {
+                    title: "Notification"
                 }
             }
         ]

@@ -1,9 +1,7 @@
 import { NavLink, Outlet, useLocation, useNavigate } from "react-router"
 import { router } from "../Router"
 
-//import './AppLayout.css'
-//import styles from './AppLayout.module.css'
-import HeaderPage from "@/components/HeaderPage/HeaderPage"
+import * as UI from "@/components" 
 
 const useRoutes = () => {
     return router.routes[0].children
@@ -74,7 +72,7 @@ const AppLayout = () => {
             {/* En-tête de page */}
             <header className="bg-body border-bottom">
                 <div className="container py-3">
-                    <HeaderPage children={title} onGoBack={goBack} showBackButton={!isHome} />
+                    <UI.HeaderPage children={title} onGoBack={goBack} showBackButton={!isHome} />
                 </div>
             </header>
 

@@ -6,7 +6,7 @@ const meta = {
   title: 'Components/Avatar',
   component: Avatar,
   args: {
-    name: 'Mamie',
+    name: 'Infotel',
   },
 } satisfies Meta<typeof Avatar>;
 
@@ -22,3 +22,8 @@ export const Selected: Story = {
 export const Large: Story = {
   args: { name: 'Inès', size: 72 },
 };
+
+export const Online: Story = {
+  args: { name: 'Inès', size: 72, selected: true },
+};
+

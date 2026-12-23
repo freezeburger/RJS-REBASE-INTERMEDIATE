@@ -6,6 +6,7 @@ import ProductFilter from './ProductFilter';
 const meta = {
   title: 'Features/ProductFilter',
   component: ProductFilter,
+  tags: ['autodocs'],
   args: {
     categories: ['beauty', 'fragrances', 'furniture', 'groceries'],
     onChangeCategory: fn(),

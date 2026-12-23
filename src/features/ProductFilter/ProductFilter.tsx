@@ -5,9 +5,14 @@ import * as Core from "@/core"
 
 interface ProductFilterProps {
   /**
-   * extrait des données de la liste des produit
+   * Extrait des données de la liste des produit
    */
   categories?: Array<Core.Products.ProductDTO["category"]>;
+  /**
+   * Fonction appelée lors du changement de catégorie
+   * @param categorie La catégorie sélectionnée
+   * @returns void
+   */
   onChangeCategory?: (categorie: string) => void;
   onChangeText?: (search: string) => void;
 

@@ -6,8 +6,8 @@ import type { FC } from "react"
 /**
  * Application Imports
  */
-import ProductFilter from "@/features/ProductFilter/ProductFilter"
-import ProductItem from "@/features/ProductItem/ProductItem"
+
+import * as Features from "@/features"
 import * as Core from "@/core"
 
 
@@ -81,12 +81,28 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
 
     const {categories} = useCategoryAPI() as { categories: Core.Products.ProductDTO["category"][] };
 
+    const [selectedCategory, setSelectedCategory] = useState<string>("");
+
+    const [searchText, setSearchText] = useState<string>("");
+
     const handleCategories = (categorie: string) => {
-        console.log(categorie)
+        setSelectedCategory(categorie.replace(/\s+/g, '-').toLocaleLowerCase())
     }
 
     const handleSearch = (search: string) => {
-        console.log(search)
+      setSearchText(search.toLocaleLowerCase())
+    }
+
+    const filteredProducts = products.filter(product => {
+        const matchesCategory = selectedCategory ? product.category === selectedCategory : true;
+        const matchesSearch = searchText ? product.title.toLowerCase().includes(searchText) : true;
+        return matchesCategory && matchesSearch;
+    });
+
+    const [selectedProduct, setSelectedProduct] = useState<Core.Products.ProductDTO | null>(null);
+
+    const handleSelectProduct = (product: Core.Products.ProductDTO) => {
+        setSelectedProduct(product);
     }
 
     return (
@@ -94,7 +110,7 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
 
             {/* Colonne gauche : filtres + action */}
             <aside className="col-lg-4">
-                <ProductFilter categories={categories } onChangeCategory={handleCategories} onChangeText={handleSearch}/>
+                <Features.ProductFilter categories={categories } onChangeCategory={handleCategories} onChangeText={handleSearch}/>
 
                 <div className="d-grid mt-3">
                     <button className="btn btn-primary" onClick={loadProducts} disabled={loading}>Load Products</button>
@@ -105,7 +121,7 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
             <section className="col-lg-8">
                 <div className="d-flex justify-content-between align-items-center mb-3">
                     <h2 className="h5 mb-0">Produits</h2>
-                    <span className="badge text-bg-primary rounded-pill">Nombre de produits: {products.length}</span>
+                    <span className="badge text-bg-primary rounded-pill">Nombre de produits: {filteredProducts.length}</span>
                 </div>
 
                 {loading &&
@@ -115,11 +131,15 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
                     </div>
                 }
 
-                {!products.length && <div className="alert alert-light border text-center">Pas de produits</div>}
+                {!filteredProducts.length && <div className="alert alert-light border text-center">Pas de produits</div>}
 
                 {
-                    products.map(product => (
-                        <ProductItem key={product.id} item={product} selected />
+                    filteredProducts.map(product => (
+                        <Features.ProductItem 
+                            key={product.id} 
+                            item={product} 
+                            selected={selectedProduct === product} 
+                            onSelect={handleSelectProduct}/>
                     ))
                 }
             </section>
