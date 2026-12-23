@@ -102,7 +102,7 @@ const SelectionPage: FC<SelectionPageProps> = ({ preload }) => {
     const [selectedProduct, setSelectedProduct] = useState<Core.Products.ProductDTO | null>(null);
 
     const handleSelectProduct = (product: Core.Products.ProductDTO) => {
-        setSelectedProduct(product);
+        setSelectedProduct(product === selectedProduct ? null : product);
     }
 
     return (
